@@ -1,0 +1,14 @@
+{
+  "name": "openclaw-claude-bridge",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Bridge between OpenClaw (Codex) and Claude via claude -p",
+  "scripts": {
+    "tunnel": "ssh -L 18789:127.0.0.1:18789 root@37.60.249.196 -N",
+    "bridge": "node bridge.mjs",
+    "start": "echo 'Run npm run tunnel in one terminal, then npm run bridge in another'"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
